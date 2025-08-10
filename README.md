@@ -1,0 +1,1 @@
+# create-azurevm-and-image-fromvm
